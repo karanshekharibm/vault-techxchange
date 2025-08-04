@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkhashicorp_vault_techxchange=self.webpackChunkhashicorp_vault_techxchange||[]).push([[237],{9754:(t,c,e)=>{e.r(c),e.d(c,{default:()=>h});var u=e(7294),a=e(6550);function h(){const t=(0,a.k6)();return(0,u.useEffect)((()=>{t.push("/vault-techxchange/labs/vault/introduction/")}),[]),null}}}]);
